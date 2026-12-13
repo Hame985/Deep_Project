@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "vocab_size": 10000,
+  "text_column": 1,
+  "label_column": 0,
+  "split_sizes": {
+    "train": 24889,
+    "validation": 5333,
+    "test": 5334
+  },
+  "config": {
+    "dataset_dir": "/home/claude/new/ArabicSentimentProject/dataset",
+    "dataset_file": "arabic_tweets_tsv/20190413/3labels/Arabic_tweets_20190413.tsv",
+    "text_column": null,
+    "label_column": null,
+    "seed": 42,
+    "test_size": 0.15,
+    "val_size": 0.15,
+    "max_vocab_size": 10000,
+    "max_sequence_length": 80,
+    "normalize_arabic": true,
+    "remove_urls": true,
+    "remove_mentions": true,
+    "remove_hashtag_symbol": false,
+    "remove_punctuation": true,
+    "collapse_repeated_chars": true,
+    "lowercase_latin": true,
+    "tfidf_max_features": 30000,
+    "tfidf_ngram_range": [
+      1,
+      2
+    ],
+    "logistic_c": 1.0,
+    "logistic_max_iter": 1000,
+    "embedding_dim": 100,
+    "bilstm_units": 64,
+    "cnn_filters": 128,
+    "cnn_kernel_size": 3,
+    "dropout_rate": 0.5,
+    "noise_stddev": 0.75,
+    "dense_units": [
+      128,
+      64,
+      32
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 10,
+    "lime_num_examples": 6,
+    "lime_num_samples": 500,
+    "output_dir": "/home/claude/new/ArabicSentimentProject/outputs",
+    "verbose": 2
+  }
+}
